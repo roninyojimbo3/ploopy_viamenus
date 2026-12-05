@@ -33,7 +33,8 @@
         "manufacturer": "Ploopy",
         "usb": {
             "shared_endpoint": {
-                "keyboard": true
+                 "keyboard": true,
+                 "mouse": false
             }
         }
     }
